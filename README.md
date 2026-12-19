@@ -1,5 +1,7 @@
 # Costco (NASDAQ: COST) — Three-Statement Model, DCF & Reverse DCF
 
+**Live demo: [costco-dcf-model.vercel.app](https://costco-dcf-model.vercel.app/)**: value Costco with the model's own cash-flow chain, see the reverse-DCF implied growth, and use a live sensitivity grid.
+
 A fully integrated financial model built from Costco's FY2024 SEC filings — and a demonstration of the modeling workflow analysts actually face on the job: **starting from a blank modeling shell and building it into a complete, balancing, decision-ready valuation.**
 
 ---
@@ -65,4 +67,4 @@ Operating leases are held flat rather than capitalized into net debt; no special
 
 ## Interactive explainer
 
-`site/` is a static web page that explains this project interactively, with the core calculations ported to JavaScript and checked against the Python/Excel outputs. Run it locally with `cd site && python3 -m http.server 8000`; `vercel.json` deploys it as a static site.
+Live at **[costco-dcf-model.vercel.app](https://costco-dcf-model.vercel.app/)**. `site/` is a static web page that explains this project interactively, with the core calculations ported to JavaScript and checked against the Python/Excel outputs. Run it locally with `cd site && python3 -m http.server 8000`; `vercel.json` deploys it as a static site.
