@@ -62,3 +62,7 @@ Two inputs are stale by design and flagged yellow: the current share price (`DCF
 ## Notes on scope
 
 Operating leases are held flat rather than capitalized into net debt; no special dividends are forecast (Costco has paid four since 2012); FY2023 was a 53-week fiscal year and growth rates are as-reported. These simplifications are documented in the model and in the accompanying memo — stating a model's limitations plainly is part of doing it properly.
+
+## Interactive explainer
+
+`site/` is a static web page that explains this project interactively, with the core calculations ported to JavaScript and checked against the Python/Excel outputs. Run it locally with `cd site && python3 -m http.server 8000`; `vercel.json` deploys it as a static site.
